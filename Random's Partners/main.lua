@@ -24,7 +24,7 @@ SMODS.Atlas{
 
 
 if RAND.compat.paperback then
-SMODS.load_file("Items/Paperback.lua")()
+SMODS.load_file("Items/paperback.lua")()
 end
 
 
